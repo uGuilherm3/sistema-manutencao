@@ -1,0 +1,6 @@
+node_modules/
+dist/
+backend/data/db.json
+*.log
+.env
+.env.local
